@@ -1,0 +1,20 @@
+{
+  "name": "hoc-nhac-vui",
+  "version": "1.0.0",
+  "description": "Học nhạc vui – app học piano, guitar, nhạc lý",
+  "main": "index.js",
+  "scripts": {
+    "sync": "cap sync ios",
+    "open": "cap open ios"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}
